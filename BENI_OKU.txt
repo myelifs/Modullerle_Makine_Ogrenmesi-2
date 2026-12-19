@@ -1,0 +1,8 @@
+Kampüs Kafeteryası Asistanı - BAŞLANGIÇ DOSYALARI
+=================================================
+veri.py : 24 günlük kafeterya kaydı (hazır, değiştirmeyin)
+main.py : başlangıç programı
+
+Spyder'da main.py'yi açıp F5 ile çalıştırarak başlayın.
+Adımları "Kafeterya_Asistani_Adim_Adim_Proje" föyündeki sırayla yapın.
+Eklediğiniz her satırın sonuna # ADIM-1, # ADIM-2 ... yazın.

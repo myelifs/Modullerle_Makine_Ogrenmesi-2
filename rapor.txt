@@ -1,0 +1,18 @@
+PROJE RAPORU - Kampüs Kafeteryası Asistanı
+
+1) Doğrusal model hangi özelliğin satışı en çok etkilediğini söylüyor?
+Sınav haftası (+24.8 kase) en büyük etkiyi yapıyor; ardından özel menü (+16.1) geliyor.
+Sıcaklık ise her 1 °C artışta satışı 6 kase azaltıyor; 20 derecelik fark 120 kase eder,
+yani toplam etki olarak sıcaklık en güçlü özelliktir. Soğuk havada çorba satışının artması mantıklı.
+
+2) Hangi model en iyi çıktı?
+Doğrusal Regresyon (MAE 8.4, R² 0.935). Veri küçük (24 gün) ve sıcaklık-satış ilişkisi
+neredeyse düz bir çizgi; ağaç tabanlı modeller ve k-NN az veriyle bu çizgiyi iyi öğrenemiyor.
+
+3) "Kaç kase?" ile "Yoğun mu?" arasındaki fark?
+"Kaç kase?" bir sayı tahminidir (regresyon: Doğrusal Regresyon ve diğerleri).
+"Yoğun mu?" bir sınıf tahminidir (sınıflandırma: Lojistik Regresyon, olasılık verir).
+
+4) 30 °C'lik bir güne güvenir miydim?
+Hayır. Verideki en yüksek sıcaklık 25 °C; 30 °C modelin hiç görmediği bir aralık.
+Doğrusal model çizgiyi uzatıp çok düşük (hatta eksi) bir sayı verebilir, bu bir tahmin değil ekstrapolasyondur.
